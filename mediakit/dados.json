@@ -1,52 +1,52 @@
 {
- "atualizado_em": "2026-12-10 08:50",
+ "atualizado_em": "2026-12-11 01:55",
  "perfil": {
   "usuario": "oduduslv",
-  "seguidores": 20362,
+  "seguidores": 20376,
   "posts": 181
  },
  "resumo": {
-  "seguidores": 20362,
-  "engajamento_pct": 5.34,
-  "alcance": 145610,
-  "contas_engajadas": 13408,
-  "cliques_link": 158,
-  "salvamentos": 3302,
+  "seguidores": 20376,
+  "engajamento_pct": 5.69,
+  "alcance": 149272,
+  "contas_engajadas": 13635,
+  "cliques_link": 165,
+  "salvamentos": 3356,
   "publicacoes": 181,
-  "visualizacoes": 495398,
-  "interacoes": 25965,
-  "visitas_perfil": 10202,
-  "media_curtidas": 813,
-  "media_comentarios": 26,
-  "posts_na_base": 11
+  "visualizacoes": 508273,
+  "interacoes": 26608,
+  "visitas_perfil": 10401,
+  "media_curtidas": 870,
+  "media_comentarios": 27,
+  "posts_na_base": 10
  },
  "reels": {
   "quantidade": 8,
-  "media_views": 17532,
+  "media_views": 17613,
   "tempo_medio_s": 12.3,
-  "tempo_total_h": 361
+  "tempo_total_h": 363
  },
  "stories": {
-  "quantidade": 104,
-  "media_views": 1517,
-  "media_alcance": 1163,
-  "desde": "2026-11-10"
+  "quantidade": 107,
+  "media_views": 1472,
+  "media_alcance": 1132,
+  "desde": "2026-11-11"
  },
  "publico": {
   "genero": [
    {
     "chave": "M",
-    "valor": 15084,
-    "pct": 75.3
+    "valor": 15120,
+    "pct": 75.4
    },
    {
     "chave": "U",
-    "valor": 3905,
-    "pct": 19.5
+    "valor": 3901,
+    "pct": 19.4
    },
    {
     "chave": "F",
-    "valor": 1047,
+    "valor": 1044,
     "pct": 5.2
    }
   ],
@@ -58,22 +58,22 @@
    },
    {
     "chave": "18-24",
-    "valor": 3367,
+    "valor": 3362,
     "pct": 16.8
    },
    {
     "chave": "25-34",
-    "valor": 9557,
+    "valor": 9576,
     "pct": 47.7
    },
    {
     "chave": "35-44",
-    "valor": 5123,
+    "valor": 5132,
     "pct": 25.6
    },
    {
     "chave": "45-54",
-    "valor": 1385,
+    "valor": 1390,
     "pct": 6.9
    },
    {
@@ -83,7 +83,7 @@
    },
    {
     "chave": "65+",
-    "valor": 176,
+    "valor": 177,
     "pct": 0.9
    }
   ],
@@ -96,32 +96,32 @@
     },
     {
      "chave": "18-24",
-     "valor": 2273,
-     "pct": 15.1
+     "valor": 2270,
+     "pct": 15.0
     },
     {
      "chave": "25-34",
-     "valor": 7253,
+     "valor": 7275,
      "pct": 48.1
     },
     {
      "chave": "35-44",
-     "valor": 4091,
+     "valor": 4103,
      "pct": 27.1
     },
     {
      "chave": "45-54",
-     "valor": 1034,
+     "valor": 1037,
      "pct": 6.9
     },
     {
      "chave": "55-64",
-     "valor": 270,
+     "valor": 271,
      "pct": 1.8
     },
     {
      "chave": "65+",
-     "valor": 123,
+     "valor": 124,
      "pct": 0.8
     }
    ],
@@ -134,27 +134,27 @@
     {
      "chave": "18-24",
      "valor": 837,
-     "pct": 21.4
+     "pct": 21.5
     },
     {
      "chave": "25-34",
-     "valor": 1894,
+     "valor": 1891,
      "pct": 48.5
     },
     {
      "chave": "35-44",
-     "valor": 798,
+     "valor": 795,
      "pct": 20.4
     },
     {
      "chave": "45-54",
-     "valor": 246,
-     "pct": 6.3
+     "valor": 248,
+     "pct": 6.4
     },
     {
      "chave": "55-64",
      "valor": 80,
-     "pct": 2.0
+     "pct": 2.1
     },
     {
      "chave": "65+",
@@ -170,28 +170,28 @@
     },
     {
      "chave": "18-24",
-     "valor": 257,
-     "pct": 24.5
+     "valor": 255,
+     "pct": 24.4
     },
     {
      "chave": "25-34",
      "valor": 410,
-     "pct": 39.2
+     "pct": 39.3
     },
     {
      "chave": "35-44",
      "valor": 234,
-     "pct": 22.3
+     "pct": 22.4
     },
     {
      "chave": "45-54",
      "valor": 105,
-     "pct": 10.0
+     "pct": 10.1
     },
     {
      "chave": "55-64",
-     "valor": 22,
-     "pct": 2.1
+     "valor": 21,
+     "pct": 2.0
     },
     {
      "chave": "65+",
@@ -203,27 +203,27 @@
   "paises": [
    {
     "chave": "BR",
-    "valor": 12818,
+    "valor": 12846,
     "pct": 65.8
    },
    {
     "chave": "MX",
-    "valor": 1517,
+    "valor": 1516,
     "pct": 7.8
    },
    {
     "chave": "IN",
-    "valor": 908,
+    "valor": 909,
     "pct": 4.7
    },
    {
     "chave": "US",
-    "valor": 828,
+    "valor": 829,
     "pct": 4.2
    },
    {
     "chave": "PE",
-    "valor": 408,
+    "valor": 407,
     "pct": 2.1
    },
    {
@@ -235,33 +235,33 @@
   "cidades": [
    {
     "chave": "São Paulo, São Paulo (state)",
-    "valor": 870,
-    "pct": 14.0
+    "valor": 867,
+    "pct": 13.9
    },
    {
     "chave": "Rio de Janeiro, Rio de Janeiro (state)",
-    "valor": 502,
+    "valor": 504,
     "pct": 8.1
    },
    {
     "chave": "Belo Horizonte, Minas Gerais",
-    "valor": 391,
+    "valor": 390,
     "pct": 6.3
    },
    {
     "chave": "Fortaleza, Ceará",
-    "valor": 360,
-    "pct": 5.8
+    "valor": 356,
+    "pct": 5.7
    },
    {
     "chave": "Lagoa Santa, Minas Gerais",
-    "valor": 329,
-    "pct": 5.3
+    "valor": 326,
+    "pct": 5.2
    },
    {
     "chave": "Manaus, Amazonas",
-    "valor": 277,
-    "pct": 4.4
+    "valor": 280,
+    "pct": 4.5
    }
   ]
  },
@@ -271,8 +271,8 @@
    "link": "https://www.instagram.com/reel/DgifCa8tYGW/",
    "data": "2026-12-04",
    "legenda": "Sextou da melhor forma possível! 🔥",
-   "views": 10989,
-   "curtidas": 689,
+   "views": 11171,
+   "curtidas": 701,
    "comentarios": 28
   },
   {
@@ -280,8 +280,8 @@
    "link": "https://www.instagram.com/reel/DgZBRXaxPGq/",
    "data": "2026-12-01",
    "legenda": "Testa e me fala o que achou 😉🤷🏽‍♂️",
-   "views": 6919,
-   "curtidas": 284,
+   "views": 6983,
+   "curtidas": 287,
    "comentarios": 3
   },
   {
@@ -289,8 +289,8 @@
    "link": "https://www.instagram.com/reel/DgVaYy0N_QH/",
    "data": "2026-11-29",
    "legenda": "Bora buscar os 10km! Vou mostrar toda a minha evolução na corrida, por aqui! 🫡",
-   "views": 7487,
-   "curtidas": 361,
+   "views": 7553,
+   "curtidas": 365,
    "comentarios": 29
   },
   {
@@ -298,8 +298,8 @@
    "link": "https://www.instagram.com/reel/DgOq73Rx0mM/",
    "data": "2026-11-27",
    "legenda": "Essa será a minha nova rotina de treinos…",
-   "views": 13799,
-   "curtidas": 913,
+   "views": 13871,
+   "curtidas": 915,
    "comentarios": 23
   },
   {
@@ -307,16 +307,16 @@
    "link": "https://www.instagram.com/reel/DgGYC-0DKi8/",
    "data": "2026-11-23",
    "legenda": "Depois de 30 dias sofridos, esse foi o resultado que alcançamos de forma natural, aos 18 a",
-   "views": 58115,
-   "curtidas": 3433,
-   "comentarios": 98
+   "views": 58283,
+   "curtidas": 3440,
+   "comentarios": 99
   },
   {
    "capa": "capas/6.jpg",
    "link": "https://www.instagram.com/reel/Df8CxYMRs_h/",
    "data": "2026-11-19",
    "legenda": "É um erro acreditar que precisa utilizar esse tipo de substância para ter um bom físico… E",
-   "views": 6863,
+   "views": 6883,
    "curtidas": 365,
    "comentarios": 18
   },
@@ -325,8 +325,8 @@
    "link": "https://www.instagram.com/reel/Df2lUbvtvZt/",
    "data": "2026-11-17",
    "legenda": "Dia 27 do nosso desafio! O que acharam?! Mudou alguma coisa?! 👇🏽",
-   "views": 23465,
-   "curtidas": 834,
+   "views": 23506,
+   "curtidas": 836,
    "comentarios": 36
   },
   {
@@ -334,8 +334,8 @@
    "link": "https://www.instagram.com/p/Dfz9MrzHCR0/",
    "data": "2026-11-16",
    "legenda": "Meu treino de inferiores completo 💪",
-   "views": 24565,
-   "curtidas": 662,
+   "views": 24596,
+   "curtidas": 663,
    "comentarios": 11
   },
   {
@@ -343,7 +343,7 @@
    "link": "https://www.instagram.com/p/Dfp0Bs9m_TF/",
    "data": "2026-11-12",
    "legenda": "Esse é meu lifestyle. 🤏🏾",
-   "views": 13864,
+   "views": 13878,
    "curtidas": 609,
    "comentarios": 15
   },
@@ -352,7 +352,7 @@
    "link": "https://www.instagram.com/reel/Dfn7ghdxb5T/",
    "data": "2026-11-12",
    "legenda": "E essa foi a transformação em 3 semanas… Me segue para acompanhar a reta final 🫡",
-   "views": 12625,
+   "views": 12655,
    "curtidas": 519,
    "comentarios": 12
   }
