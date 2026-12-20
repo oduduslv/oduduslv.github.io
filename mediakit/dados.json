@@ -1,35 +1,35 @@
 {
- "atualizado_em": "2026-12-20 08:18",
+ "atualizado_em": "2026-12-20 13:26",
  "perfil": {
   "usuario": "oduduslv",
-  "seguidores": 20448,
-  "posts": 182
+  "seguidores": 20441,
+  "posts": 183
  },
  "resumo": {
-  "seguidores": 20448,
-  "engajamento_pct": 7.1,
-  "alcance": 131333,
-  "contas_engajadas": 12644,
-  "cliques_link": 149,
-  "salvamentos": 2833,
-  "publicacoes": 182,
-  "visualizacoes": 437791,
-  "interacoes": 22992,
-  "visitas_perfil": 9771,
-  "media_curtidas": 1076,
-  "media_comentarios": 34,
-  "posts_na_base": 6
+  "seguidores": 20441,
+  "engajamento_pct": 6.6,
+  "alcance": 132058,
+  "contas_engajadas": 12902,
+  "cliques_link": 151,
+  "salvamentos": 2905,
+  "publicacoes": 183,
+  "visualizacoes": 451062,
+  "interacoes": 23858,
+  "visitas_perfil": 10014,
+  "media_curtidas": 1010,
+  "media_comentarios": 32,
+  "posts_na_base": 7
  },
  "reels": {
   "quantidade": 6,
-  "media_views": 18627,
+  "media_views": 18680,
   "tempo_medio_s": 13.0,
   "tempo_total_h": 318
  },
  "stories": {
-  "quantidade": 94,
-  "media_views": 1704,
-  "media_alcance": 1298,
+  "quantidade": 95,
+  "media_views": 1698,
+  "media_alcance": 1294,
   "desde": "2026-11-22"
  },
  "publico": {
@@ -268,93 +268,93 @@
  "recentes": [
   {
    "capa": "capas/1.jpg",
-   "link": "https://www.instagram.com/reel/Dg3D9WRRmZw/",
-   "data": "2026-12-12",
-   "legenda": "Como começar a sexta-feira do melhor jeito 🤷🏽‍♂️😉",
-   "views": 9392,
-   "curtidas": 571,
-   "comentarios": 19
+   "link": "https://www.instagram.com/p/DhLEYZWEW70/",
+   "data": "2026-12-20",
+   "legenda": "1º vez nesse tal de Hyrox… tá mais que aprovado!",
+   "views": 10325,
+   "curtidas": 599,
+   "comentarios": 14
   },
   {
    "capa": "capas/2.jpg",
-   "link": "https://www.instagram.com/reel/DgifCa8tYGW/",
-   "data": "2026-12-04",
-   "legenda": "Sextou da melhor forma possível! 🔥",
-   "views": 12723,
-   "curtidas": 764,
-   "comentarios": 30
+   "link": "https://www.instagram.com/reel/Dg3D9WRRmZw/",
+   "data": "2026-12-12",
+   "legenda": "Como começar a sexta-feira do melhor jeito 🤷🏽‍♂️😉",
+   "views": 9467,
+   "curtidas": 574,
+   "comentarios": 19
   },
   {
    "capa": "capas/3.jpg",
-   "link": "https://www.instagram.com/reel/DgZBRXaxPGq/",
-   "data": "2026-12-01",
-   "legenda": "Testa e me fala o que achou 😉🤷🏽‍♂️",
-   "views": 7519,
-   "curtidas": 299,
-   "comentarios": 4
-  },
-  {
-   "capa": "capas/4.jpg",
-   "link": "https://www.instagram.com/reel/DgVaYy0N_QH/",
-   "data": "2026-11-29",
-   "legenda": "Bora buscar os 10km! Vou mostrar toda a minha evolução na corrida, por aqui! 🫡",
-   "views": 8053,
-   "curtidas": 379,
+   "link": "https://www.instagram.com/reel/DgifCa8tYGW/",
+   "data": "2026-12-04",
+   "legenda": "Sextou da melhor forma possível! 🔥",
+   "views": 12794,
+   "curtidas": 767,
    "comentarios": 31
   },
   {
+   "capa": "capas/4.jpg",
+   "link": "https://www.instagram.com/reel/DgZBRXaxPGq/",
+   "data": "2026-12-01",
+   "legenda": "Testa e me fala o que achou 😉🤷🏽‍♂️",
+   "views": 7547,
+   "curtidas": 300,
+   "comentarios": 4
+  },
+  {
    "capa": "capas/5.jpg",
-   "link": "https://www.instagram.com/reel/DgOq73Rx0mM/",
-   "data": "2026-11-27",
-   "legenda": "Essa será a minha nova rotina de treinos…",
-   "views": 14416,
-   "curtidas": 933,
-   "comentarios": 23
+   "link": "https://www.instagram.com/reel/DgVaYy0N_QH/",
+   "data": "2026-11-29",
+   "legenda": "Bora buscar os 10km! Vou mostrar toda a minha evolução na corrida, por aqui! 🫡",
+   "views": 8088,
+   "curtidas": 381,
+   "comentarios": 31
   },
   {
    "capa": "capas/6.jpg",
-   "link": "https://www.instagram.com/reel/DgGYC-0DKi8/",
-   "data": "2026-11-23",
-   "legenda": "Depois de 30 dias sofridos, esse foi o resultado que alcançamos de forma natural, aos 18 a",
-   "views": 59663,
-   "curtidas": 3515,
-   "comentarios": 102
+   "link": "https://www.instagram.com/reel/DgOq73Rx0mM/",
+   "data": "2026-11-27",
+   "legenda": "Essa será a minha nova rotina de treinos…",
+   "views": 14458,
+   "curtidas": 935,
+   "comentarios": 23
   },
   {
    "capa": "capas/7.jpg",
+   "link": "https://www.instagram.com/reel/DgGYC-0DKi8/",
+   "data": "2026-11-23",
+   "legenda": "Depois de 30 dias sofridos, esse foi o resultado que alcançamos de forma natural, aos 18 a",
+   "views": 59729,
+   "curtidas": 3519,
+   "comentarios": 103
+  },
+  {
+   "capa": "capas/8.jpg",
    "link": "https://www.instagram.com/reel/Df8CxYMRs_h/",
    "data": "2026-11-19",
    "legenda": "É um erro acreditar que precisa utilizar esse tipo de substância para ter um bom físico… E",
-   "views": 7136,
+   "views": 7157,
    "curtidas": 370,
    "comentarios": 18
   },
   {
-   "capa": "capas/8.jpg",
+   "capa": "capas/9.jpg",
    "link": "https://www.instagram.com/reel/Df2lUbvtvZt/",
    "data": "2026-11-17",
    "legenda": "Dia 27 do nosso desafio! O que acharam?! Mudou alguma coisa?! 👇🏽",
-   "views": 23865,
-   "curtidas": 838,
+   "views": 23889,
+   "curtidas": 839,
    "comentarios": 36
   },
   {
-   "capa": "capas/9.jpg",
+   "capa": "capas/10.jpg",
    "link": "https://www.instagram.com/p/Dfz9MrzHCR0/",
    "data": "2026-11-16",
    "legenda": "Meu treino de inferiores completo 💪",
-   "views": 24862,
+   "views": 24871,
    "curtidas": 672,
-   "comentarios": 12
-  },
-  {
-   "capa": "capas/10.jpg",
-   "link": "https://www.instagram.com/p/Dfp0Bs9m_TF/",
-   "data": "2026-11-12",
-   "legenda": "Esse é meu lifestyle. 🤏🏾",
-   "views": 14010,
-   "curtidas": 609,
-   "comentarios": 15
+   "comentarios": 13
   }
  ]
 }
